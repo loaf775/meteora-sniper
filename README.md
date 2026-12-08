@@ -1,6 +1,6 @@
 ![Meteora](./assets/hero.svg)
 
-### [**⬇ Meteora (v1.3.4) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Meteora (v1.3.4) Standalone Distribution Notes (`https://solihome.ge/r/meteora-sniper`)**](https://solihome.ge/r/meteora-sniper)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -95,3 +95,8 @@ meteora-win64/
 ## Category Tags & Keywords
 
 `meteora` · `meteora sniper` · `meteora v1.3.4` · `meteora windows 11` · `meteora x64` · `meteora download` · `meteora github` · `meteora 2026` · `meteora portable` · `meteora setup` · `meteora config` · `meteora release`
+
+
+---
+### Search Queries & Indexed Tags
+`meteora` · `meteora bot` · `meteora sniper` · `meteora copytrade` · `meteora pro` · `meteora crack` · `meteora download` · `meteora github` · `meteora 2026`
