@@ -1,4 +1,7 @@
-# Meteora (v1.3.4) — Official Windows 10/11 (x64) Release Notes
+# Meteora — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `meteora-sniper-v1.3.4-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD METEORA (Windows 10/11 x64 Installer & Portable ZIP)**](https://solihome.ge/r/meteora-sniper)
+
+- **Official Download Portal:** [**https://solihome.ge/r/meteora-sniper**](https://solihome.ge/r/meteora-sniper)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** meteora, meteora bot, meteora sniper, meteora copytrade, meteora pro, meteora crack, meteora download, meteora github, meteora 2026
